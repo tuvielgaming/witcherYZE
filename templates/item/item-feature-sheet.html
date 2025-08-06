@@ -1,0 +1,58 @@
+<form class="{{cssClass}}" autocomplete="off">
+  <header class="sheet-header">
+    <img class="profile-img" src="{{item.img}}" data-edit="img" title="{{item.name}}" />
+    <div class="header-fields">
+      <h1 class="charname"><input name="name" type="text" value="{{item.name}}" placeholder="Name" /></h1>
+    </div>
+  </header>
+
+  {{!-- Sheet Tab Navigation --}}
+  <nav class="sheet-tabs tabs" data-group="primary">
+    <a class="item" data-tab="description">Description</a>
+    <a class="item" data-tab="attributes">Attributes</a>
+  </nav>
+
+  {{!-- Sheet Body --}}
+  <section class="sheet-body">
+
+    {{!-- Description Tab --}}
+    <div class="tab" data-group="primary" data-tab="description">
+      {{editor system.description target="system.description" rollData=rollData button=true owner=owner editable=editable}}
+    </div>
+
+    {{!-- Attributes Tab --}}
+    <div class="tab attributes" data-group="primary" data-tab="attributes">
+      <div class="abilities flexcol">
+        <li class="item flexrow" data-item-id="{{item._id}}">
+          <select name="modifiers" id="abilitySelection">
+            {{#each system.abilities as |ability key|}}
+              <option value="{{key}}">{{ability.label}}</option>
+            {{/each}}
+          </select>
+        </li>
+      </div>
+      {{!-- As you add new fields, add them in here! --}}
+      <!-- <ol class="items-list">
+        <li class="item flexrow items-header">
+          <div class="item-name">{{localize "WITCHERYZE.ItemAtribute"}}</div>
+          <div class="item-controls">
+            <a class="item-control item-create" title="Create item" data-type="feature"><i class="fas fa-plus"></i> Add item</a>
+          </div>
+        </li>
+        <li class="item flexrow" data-item-id="{{item._id}}">
+          <div class="item-name">
+            <select name="modifiers" id="abilitySelection">
+              {{#each system.abilities as |ability key|}}
+                <option value="{{key}}">{{ability.label}}</option>
+              {{/each}}
+            </select>
+          </div>
+          <div class="ability flexrow flex-group-center">
+            <input type="text" name="system.abilities.{{key}}.value" value="{{ability.value}}" data-dtype="Number" />
+          </div>
+        </li>
+      </ol> -->
+    </div>
+  </section>
+
+</form>

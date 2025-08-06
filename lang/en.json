@@ -1,0 +1,19 @@
+{
+  "WITCHERYZE.AbilityStr": "Strength",
+  "WITCHERYZE.AbilityAgi": "Agility",
+  "WITCHERYZE.AbilityWis": "Wisdom",
+  "WITCHERYZE.AbilityEmp": "Empathy",
+  "WITCHERYZE.AbilityStrAbbr": "str",
+  "WITCHERYZE.AbilityAgiAbbr": "agi",
+  "WITCHERYZE.AbilityWisAbbr": "wis",
+  "WITCHERYZE.AbilityEmpAbbr": "emp",
+  "WITCHERYZE.EffectCreate": "Create Effect",
+  "WITCHERYZE.EffectToggle": "Toggle Effect",
+  "WITCHERYZE.EffectEdit": "Edit Effect",
+  "WITCHERYZE.EffectDelete": "Delete Effect",
+  "WITCHERYZE.Add": "Add",
+  "WITCHERYZE.AbilityHealth": "Health",
+  "WITCHERYZE.AbilityPower": "Magic Points",
+  "WITCHERYZE.AbilityAdrenaline": "Adrenaline",
+  "WITCHERYZE.ItemAtribute": "Attribute"
+}

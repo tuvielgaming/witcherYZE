@@ -1,0 +1,112 @@
+{
+  "Actor": {
+    "types": [
+      "character",
+      "npc"
+    ],
+    "templates": {
+      "base": {
+        "health": {
+          "value": 0,
+          "min": 0,
+          "max": 10
+        },
+        "power": {
+          "value": 0,
+          "min": 0,
+          "max": 0
+        },
+        "adrenaline": {
+          "value": 0,
+          "min": 0,
+          "max": 10
+        },
+        "initiative": {
+          "value": "1d6"
+        },
+        "biography": ""
+      }
+    },
+    "character": {
+      "templates": [
+        "base"
+      ],
+      "attributes": {
+        "level": {
+          "value": 1
+        }
+      },
+      "abilities": {
+        "str": {
+          "value": 2
+        },
+        "agi": {
+          "value": 2
+        },
+        "wis": {
+          "value": 2
+        },
+        "emp": {
+          "value": 2
+        }
+      }
+    },
+    "npc": {
+      "templates": [
+        "base"
+      ],
+      "cr": 0
+    }
+  },
+  "Item": {
+    "types": [
+      "item",
+      "feature",
+      "spell"
+    ],
+    "templates": {
+      "base": {
+        "description": "",
+        "abilities": {
+          "str": {
+            "value": 2
+          },
+          "agi": {
+            "value": 2
+          },
+          "wis": {
+            "value": 2
+          },
+          "emp": {
+            "value": 2
+          }
+        }
+      }
+    },
+    "item": {
+      "templates": [
+        "base"
+      ],
+      "quantity": 1,
+      "weight": 0,
+      "formula": "d20 + @str.mod + ceil(@lvl / 2)"
+    },
+    "feature": {
+      "templates": [
+        "base"
+      ],
+      "mechanic": [
+        {
+          "attribute": null,
+          "mod": 0
+        }
+      ]
+    },
+    "spell": {
+      "templates": [
+        "base"
+      ],
+      "spellLevel": 1
+    }
+  }
+}
