@@ -40,7 +40,7 @@
   "packFolders": [],
   "socket": false,
   "manifest": "https://github.com/tuvielgaming/witcherYZE/releases/latest/download/system.json",
-  "download": "https://github.com/tuvielgaming/witcherYZE/releases/download/1.0.0/system.zip",
+  "download": "https://github.com/tuvielgaming/witcherYZE/releases/download/1.0.0/witcherYZE.zip",
   "background": "systems/witcherYZE/assets/TheWitcherYZE.jpg",
   "gridDistance": 5,
   "gridUnits": "ft",
